@@ -51,6 +51,5 @@ When possible, `bap` will find the following binary executables in your environm
                                   bgzip is in PATH
   --tabix-path TEXT               Path to samtools; by default, assumes that
                                   tabix is in PATH
-
 ```
 
