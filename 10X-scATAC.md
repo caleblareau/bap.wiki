@@ -36,3 +36,6 @@ bap2 bam -i atac_v1_pbmc_5k_possorted_bam.bam -o public_pbmcs5k_bap -r hg19 -c 1
 
 Here, the `-c 12` specified 12 cores; the `-bt CB` indicates the the cell barcode tag is "CB" (consistent with the 10X standard, and the universe of barcodes considered for merging are only those called "cells" by the original `CellRanger` knee call. Additionally `-r` specifies the reference genome; update accordingly to your use case (both analyses here used `hg19`, which is the default). Use `bap2 --help` to see all possible command line configurations.
 
+#### Examine output files
+
+While all output files will hopefully be of some value ([see here](https://github.com/caleblareau/bap/wiki/Output-files)), one particularly useful file that should drag-and-drop with other existing workflows for 10X scATAC-seq data is the `*.fragments.tsv.gz` file, which is compressed with `bgzip` and indexed with `tabix` akin to what comes out of CellRanger. However, these fragments have been merged between the constitutive barcodes that were predicted to be barcode multiplets. 
