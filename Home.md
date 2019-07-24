@@ -15,3 +15,5 @@ When you execute `bap2` the most recent CLI of the software will be utilized and
 ## Why isn't there a `CB` tag in the default workflow? 
 
 This is due to philosophical differences in terms of what oligonucleotide barcode represents. In the [10X standard](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/output/bam), `CB` is generally equated to be a cell barcode. Since a major component of `bap` is that we've now shown 1 barcode =/= 1 cell, we adopt a different tag logic. Namely, `XB = 1 observed oligonucleotide barcode` and `DB = 1 inferred droplet barcode`. In other words, `DB` represents the compilation of merged barcodes after they've been identified to be barcode multiplets. 
+
+In order to make the software work with 10X scATAC-seq data ([see here](https://github.com/caleblareau/bap/wiki/10X-scATAC)), one must minimally specify `-bt CB` that indicates that the oligonucleotide tag is indicated in the `CB` SAM tag (assuming a default execution from the CellRanger pipline).
