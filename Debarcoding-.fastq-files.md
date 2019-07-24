@@ -10,7 +10,7 @@ bap-barcode v2.1 -a fastq_br/biorad_v2_R1.fastq.gz -b fastq_br/biorad_v2_R2.fast
 bap-barcode v2.1-multi -a fastq_br/biorad_v2-multi_R1.fastq.gz -b fastq_br/biorad_v2-multi_R2.fastq.gz --nmismatches 1
 ```
 
-We note that v2.1-multi corresponds to the multiplexed Tn5 (dsciATAC) protocol. 
+We note that v2.1-multi corresponds to the multiplexed Tn5 (dsciATAC) protocol. A full descriptor of valid barcodes and their corresponding [sequences is available here](https://github.com/caleblareau/bap/blob/master/tests/fastq_br/dscATAC_dsciATAC_bead_structures.xlsx)
 
 After de-barcoding, alignment using `bwa` follows --
 ```
