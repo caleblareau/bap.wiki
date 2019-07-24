@@ -1,4 +1,4 @@
-# Fragment generation
+## Fragment generation
 
 We note that this modality is not officially supported but may still be useful nonetheless.
 
@@ -8,5 +8,4 @@ The only time `bap-frag` should be used is reanalyzing already-processed data wi
 
 ```
 bap-frag -i data/jaccardPairsForIGV.bam -be for_frag/jaccardPairsForIGV.barcodeTranslate.tsv -o frag_bap_test -z
-
 ```
