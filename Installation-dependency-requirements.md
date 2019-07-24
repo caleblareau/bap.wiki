@@ -1,0 +1,56 @@
+# Installation
+
+This pipeline 
+
+**Recommended:**
+First, create a `python` virtual environment in some working directory to keep things tidy:
+
+```
+python3 -m venv venv3
+source venv3/bin/activate
+```
+
+Next, install `bap`:
+
+```
+git clone https://github.com/caleblareau/bap.git
+cd bap
+pip3 install -e . 
+```
+
+Verify install:
+
+```
+bap2 --help
+```
+
+This should verify that the tool and the python package dependencies are all installed. 
+
+## Additional requirements
+
+In addition the python bap package, the following tools should be installed:
+
+- `R` with packages `GenomicRanges`, `data.table`, and `dplyr`
+- `bedtools` (v2.25+)
+- `samtools` (v1.9+)
+- `bgzip`
+- `tabix`
+
+## Manually specify binaries
+
+When possible, `bap` will find the following binary executables in your environment: `R`, `bedtools`, `samtools`, `bgzip`, and `tabix`. If you want to manually specify which is being executed, you can use these command line parameters:
+
+```
+  --r-path TEXT                   Path to R; by default, assumes that R is in
+                                  PATH
+  --bedtools-path TEXT            Path to bedtools; by default, assumes that
+                                  bedtools is in PATH
+  --samtools-path TEXT            Path to samtools; by default, assumes that
+                                  samtools is in PATH
+  --bgzip-path TEXT               Path to bgzip; by default, assumes that
+                                  bgzip is in PATH
+  --tabix-path TEXT               Path to samtools; by default, assumes that
+                                  tabix is in PATH
+
+```
+
