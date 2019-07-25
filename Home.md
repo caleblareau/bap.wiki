@@ -1,19 +1,1 @@
 Welcome to the `bap` wiki! Please select from the topics in the right-hand toolbar for more information. 
-
-# Frequently asked questions
-
-## What's going on with bap versus bap2?
-
-In terms of user experience, very little is different. Both modules perform the same essential steps to nominate abundant barcodes, identify barcode multiplets, and then merge corresponding barcodes. The majority of the differences are in internal data structures. These updates enable `bap2` to be 1) significantly faster 2) handle 10X scATAC data as input and 3) automatically produce fragment files for resulting datasets. 
-
-Unless you have a very specific use case of needing to reproduce results from [this paper](https://www.ncbi.nlm.nih.gov/pubmed/31235917), use `bap2`.
-
-In other words, when you execute `bap`, an older version of the software (which we kept around for legacy reasons) will be executed but will be sub-optimal in terms of time, memory requirements, and output files. 
-
-When you execute `bap2` the most recent CLI of the software will be utilized and will provide the best user experience. 
-
-## Why isn't there a `CB` tag in the default workflow? 
-
-This is due to philosophical differences in terms of what oligonucleotide barcode represents. In the [10X standard](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/output/bam), `CB` is generally equated to be a cell barcode. Since a major component of `bap` is that we've now shown 1 barcode =/= 1 cell, we adopt a different tag logic. Namely, `XB = 1 observed oligonucleotide barcode` and `DB = 1 inferred droplet barcode`. In other words, `DB` represents the compilation of merged barcodes after they've been identified to be barcode multiplets. 
-
-In order to make the software work with 10X scATAC-seq data ([see here](https://github.com/caleblareau/bap/wiki/10X-scATAC)), one must minimally specify `-bt CB` that indicates that the oligonucleotide tag is indicated in the `CB` SAM tag (assuming a default execution from the CellRanger pipline).
