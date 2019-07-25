@@ -30,7 +30,7 @@ This should verify that the tool and the python package dependencies are all ins
 
 In addition the python bap package, the following tools should be installed:
 
-- `R` with packages `GenomicRanges`, `data.table`, and `dplyr`
+- `R` with packages `GenomicRanges`, `ggplot2`, `cowplot`, `data.table`, and `dplyr`
 - `bedtools` (v2.25+)
 - `samtools` (v1.9+)
 - `bgzip`
