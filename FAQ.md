@@ -3,13 +3,13 @@
 
 ## What's going on with bap versus bap2?
 
-In terms of user experience, very little is different. Both modules perform the same essential steps to nominate abundant barcodes, identify barcode multiplets, and then merge corresponding barcodes. The majority of the differences are in internal data structures. These updates enable `bap2` to be 1) significantly faster 2) handle 10X scATAC data as input and 3) automatically produce fragment files for resulting datasets. 
+In terms of user experience, very little is different, but we absolutely recommend running `bap2` once this module is installed. Both modules perform the same essential steps to nominate abundant barcodes, identify barcode multiplets, and then merge corresponding barcodes. The majority of the differences are in internal data structures. These updates enable `bap2` to be 1) significantly faster 2) handle 10X scATAC data as input and 3) automatically produce fragment files for resulting datasets. 
 
 Unless you have a very specific use case of needing to reproduce results from [this paper](https://www.ncbi.nlm.nih.gov/pubmed/31235917), use `bap2`.
 
 In other words, when you execute `bap`, an older version of the software (which we kept around for legacy reasons) will be executed but will be sub-optimal in terms of time, memory requirements, and output files. 
 
-When you execute `bap2` the most recent CLI of the software will be utilized and will provide the best user experience. 
+When you execute `bap2` the most recent CLI of the software will be utilized and will provide the best user experience. We are also actively maintaining `bap2` and will respond to user issues in this module. 
 
 ## Why isn't there a `CB` tag in the default workflow? 
 
