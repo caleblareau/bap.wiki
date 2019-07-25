@@ -35,10 +35,11 @@ In addition the python bap package, the following tools should be installed:
 - `samtools` (v1.9+)
 - `bgzip`
 - `tabix`
+- `snakemake` (which should be installed as part of the `bap` installation
 
 ## Manually specify binaries
 
-When possible, `bap` will find the following binary executables in your environment: `R`, `bedtools`, `samtools`, `bgzip`, and `tabix`. If you want to manually specify which is being executed, you can use these command line parameters:
+When possible, `bap` will find the following binary executables in your environment: `R`, `bedtools`, `samtools`, `bgzip`, `tabix`, and `snakemake`. If you want to manually specify which is being executed, you can use these command line parameters:
 
 ```
   --r-path TEXT                   Path to R; by default, assumes that R is in
@@ -49,7 +50,9 @@ When possible, `bap` will find the following binary executables in your environm
                                   samtools is in PATH
   --bgzip-path TEXT               Path to bgzip; by default, assumes that
                                   bgzip is in PATH
-  --tabix-path TEXT               Path to samtools; by default, assumes that
+  --tabix-path TEXT               Path to tabix; by default, assumes that
                                   tabix is in PATH
+  --snakemake-path TEXT           Path to snakemake; by default, assumes that
+                                  snakemake is in PATH
 ```
 
