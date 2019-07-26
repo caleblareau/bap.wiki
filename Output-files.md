@@ -20,7 +20,7 @@ tgtttagtccgctcacagctt,taacgccaccggctaactctt,32,26920,29784,0.00056,FALSE
 
 ## run.barcodeTranslate.tsv
 
-This is a simple two-column file that has the old barcode (left) and the new barcode (right) based on the run of `bap`. Here, the top two barcodes have the same "after" barcode, meaning they were barcode multiplets that were merged. 
+This is a simple two-column file that has the old barcode (left) and the new barcode (right) based on the run of `bap`. Here, the top two barcodes have the same "after" barcode, meaning they were barcode multiplets that were merged. The new barcodes have three components. First the *run* part specifies the name (often the prefix of the bam file). Second, the *_BCxxx_* part will be a unique barcode identifier. Third the *_Nxx* part of the barcode will specify how many of the original bead barcodes were merged when determining the new droplet-level barcode. 
 
 ```
 cgcaatcctcatttttctgca	run_BC1_N02
@@ -32,7 +32,7 @@ taacgccaccggctaactctt	run_BC3_N01
 
 ## run.HQbeads.tsv
 
-Simple file that reports the universe of considered barcodes for analysis. 
+Simple file that reports the universe of considered barcodes for analysis. This may be a copy of a user-specified file if `--barcode-whitelist` was used. 
 
 ```
 actcaataccatgcggttagt
@@ -69,6 +69,14 @@ run_BC1_N02,107739,40070,390,111,0.628,43818,191.9,184,0.322,0
 run_BC2_N01,53042,21211,881,272,0.6,23760,153.4,122,0.536,0
 runBC3_N01,45179,19202,954,305,0.575,22040,179.1,162,0.4653,0
 ```
+
+Of note, FRIP will return `0` if the user did not specify ay input peaks (`--peak-file` in the original command line execution). 
+
+The librarySize column represents the "total" number of unique nuclear molecules that were possible using the Lander-Waterman equation. 
+
+When using a species-mixed genome, `bap` will automatically append additional columns that will reflect the species-specified quantifications for mouse and human. 
+
+Finally, when the user executes with the `--one-to-one` flag, the original barcode will also be appended to this QC report. 
 
 # Additional outputs
 
