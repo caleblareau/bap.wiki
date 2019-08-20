@@ -1,6 +1,6 @@
 # Installation
 
-This pipeline 
+The `bap` pipeline primarily relies on a Python3 package that contains most necessary information and meta data for downstream processing. Additional environmental tools and packages are required for functionality, which are outlined here. 
 
 **Recommended:**
 First, create a `python` virtual environment in some working directory to keep things tidy:
