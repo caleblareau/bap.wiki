@@ -37,6 +37,8 @@ In addition the python bap package, the following tools should be installed:
 - `tabix`
 - `snakemake` (which should be installed as part of the `bap` installation
 
+**Note:** if you specify a valid file with `--peak-file`, a peaks x cell [RangedSummarizedExperiment](https://www.bioconductor.org/packages/devel/bioc/vignettes/SummarizedExperiment/inst/doc/SummarizedExperiment.html) will be generated, meaning that the `SummarizedExperiment` package is also a dependency when using this flag. 
+
 ## Manually specify binaries
 
 When possible, `bap` will find the following binary executables in your environment: `R`, `bedtools`, `samtools`, `bgzip`, `tabix`, and `snakemake`. If you want to manually specify which is being executed, you can use these command line parameters:
