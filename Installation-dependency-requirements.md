@@ -30,12 +30,12 @@ This should verify that the tool and the python package dependencies are all ins
 
 In addition the python bap package, the following tools should be installed:
 
-- `R` with packages `GenomicRanges`, `ggplot2`, `cowplot`, `data.table`, and `dplyr`
+- `R` with packages `GenomicRanges`, `ggplot2`, `data.table`, and `dplyr`
 - `bedtools` (v2.25+)
 - `samtools` (v1.9+)
 - `bgzip`
 - `tabix`
-- `snakemake` (which should be installed as part of the `bap` installation
+- `snakemake` (which should be present as part of the `bap` installation)
 
 **Note:** if you specify a valid file with `--peak-file`, a peaks x cell [RangedSummarizedExperiment](https://www.bioconductor.org/packages/devel/bioc/vignettes/SummarizedExperiment/inst/doc/SummarizedExperiment.html) will be generated, meaning that the `SummarizedExperiment` package is also a dependency when using this flag. 
 
