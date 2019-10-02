@@ -10,7 +10,9 @@ Assuming that `CellRanger` was run with default parameters and with a specified 
 bap2 bam -i CR_out/outs/possorted_bam.bam -o local_CR_bap -r hg19 -c 12 -bt CB -w CR_out/outs/filtered_peak_bc_matrix/barcodes.tsv 
 ```
 
-See all of the data here: `https://support.10xgenomics.com/single-cell-atac/datasets/1.1.0/atac_v1_pbmc_5k`
+## Look at existing public data
+
+All raw files can be found here: `https://support.10xgenomics.com/single-cell-atac/datasets/1.1.0/atac_v1_pbmc_5k`
 
 #### Download and setup data
 
