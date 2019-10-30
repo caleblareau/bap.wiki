@@ -10,8 +10,12 @@ python3 -m venv venv3
 source venv3/bin/activate
 ```
 
-Next, install `bap`:
+Next, install `bap` from [PyPi](https://pypi.org/project/bap-atac/):
+```
+pip install bap-atac
+```
 
+You can also 
 ```
 git clone https://github.com/caleblareau/bap.git
 cd bap
