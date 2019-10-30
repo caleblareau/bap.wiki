@@ -15,6 +15,9 @@ In other words, when you execute `bap`, an older version of the software (which 
 
 When you execute `bap2` the most recent CLI of the software will be utilized and will provide the best user experience. We are also actively maintaining `bap2` and will respond to user issues in this module. 
 
+## What is bap-atac?
+The actual Python package name is `bap-atac`, which was established for hosting on [PyPi](https://pypi.org/project/bap-atac/) since `bap` is a common name and already taken. 
+
 ## Why isn't there a `CB` tag in the default workflow? 
 
 This is due to philosophical differences in terms of what oligonucleotide barcode represents. In the [10X standard](https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/output/bam), `CB` is generally equated to be a cell barcode. Since a major component of `bap` is that we've now shown 1 barcode =/= 1 cell, we adopt a different tag logic. Namely, `XB = 1 observed oligonucleotide barcode` and `DB = 1 inferred droplet barcode`. In other words, `DB` represents the compilation of merged barcodes after they've been identified to be barcode multiplets. 
