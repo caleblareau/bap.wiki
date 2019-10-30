@@ -2,7 +2,7 @@
 We've tested these tools internally extensively on different machines and hope that they will work for you out-of-the-box. If not, please follow these guidelines:
 
 ### First, make sure everything is installed
-We've outlined the system [installation requirements here](https://github.com/caleblareau/bap/wiki/Installation-dependency-requirements)
+We've outlined the system [installation requirements here](https://github.com/caleblareau/bap/wiki/Installation-&--dependencies).
 
 ### If you've verified that everything is installed...
 Try allocating more memory per core. While we've attempted to make `bap2` as memory-friendly as possible, there are still a couple of bottle-neck sections of the code. The majority of the errors that have been encountered by other users have been solved by allocating more memory per core. Please try this. 
