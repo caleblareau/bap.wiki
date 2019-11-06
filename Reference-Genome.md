@@ -33,3 +33,4 @@ The regions listed in this file are used to compute TSS enrichment statistics pe
 
 A simple string that should match one of the contig names in the bedtools genome file. Specify this with `-mc` or `--mito-chromosome`.
 
+Examples of each of these files [can be found here](https://github.com/caleblareau/bap/tree/master/bap/anno)
