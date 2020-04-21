@@ -18,7 +18,7 @@ bwa mem /path/to/hg19.fa debarcode-c001_1.fastq.gz debarcode-c001_2.fastq.gz | s
 samtools index debarcode.bam
 ```
 
-Finally, to append the barcode as a SAM flag, use the `bap-anno` module. 
+Finally, to append the barcode as a SAM flag, use the `bap-reanno` module. 
 
 ## Help / user options
 
