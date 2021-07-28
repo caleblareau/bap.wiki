@@ -1,7 +1,7 @@
 # Debarcoding BioRad dscATAC and dsciATAC data
 
 ## Update July 28, 2021*
-Thanks to the nice engineering from @ghuls (and originally discussed[here](https://github.com/caleblareau/bap/issues/32#issuecomment-888139435)), a more parsimonious and efficient way of processing the fastq files for pre-processing in `bap` can be found here: https://github.com/aertslab/single_cell_toolkit.
+Thanks to the nice engineering from @ghuls (and originally discussed [in the issues](https://github.com/caleblareau/bap/issues/32#issuecomment-888139435)), a more parsimonious and efficient way of processing the fastq files for pre-processing in `bap` can be found here: https://github.com/aertslab/single_cell_toolkit.
 
 ## Method for reproducing Lareau*, Duarte*, Chew*, et al 2019 Nature Biotechnology
 Depending on the version of the technology, the `bap-barcode` module extracts the corresponding
